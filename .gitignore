@@ -1,0 +1,3 @@
+site/*.html
+!site/index.html
+!site/404.html
